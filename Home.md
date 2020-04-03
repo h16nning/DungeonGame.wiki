@@ -1,0 +1,1 @@
+Das ist die Wiki des Projekts. Hier ist eine weitergehende Dokumentation zu finden.
