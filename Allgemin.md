@@ -1,0 +1,1 @@
+Dies ist ein Projekt, dessen Ziel es ist einen kleinen Dungeon-Crawler zu programmieren. Der Code ist in Java verfasst. Vor kurzem wurde das Projekt nach LibGDX geportet.
