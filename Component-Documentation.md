@@ -37,7 +37,7 @@ Diese Component fügt dem GameObject eine einfache oder animierte, Textur aus de
 ### MovementTextureComponent
 Diese Component verwaltet die Textur eines GameObjects abhängig von seiner Geschwindigkeit und Richtung.
 
-**Benötigte Components: ** MovementComponent
+**Benötigte Components:** MovementComponent
 
 **Parameter:**
 | Name      | Typ      | Beschreibung                                                 |
