@@ -61,3 +61,5 @@ public class ExampleComponent extends Component {
 Dieses Verhalten kann z.B. für Konstanten nützlich sein, die bei allen GameObjects gleich sein sollen und nicht gespeichert werden, oder bei Werten, die eben erst nach dem Zuweisen zum GameObject festgelegt werden sollen (etwa eine Texture, die bei jedem GameObject zufällig neu gewählt werden soll).
 
 Nun können mithilfe der Component Änderungen am GameObject vorgenommen werden. Die Attribut `gameObject` verweist dabei auf das GameObject, dem diese Component zugeordnet ist.
+
+*more to come*
