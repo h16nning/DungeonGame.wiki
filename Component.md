@@ -60,6 +60,6 @@ public class ExampleComponent extends Component {
 
 Dieses Verhalten kann z.B. für Konstanten nützlich sein, die bei allen GameObjects gleich sein sollen und nicht gespeichert werden, oder bei Werten, die eben erst nach dem Zuweisen zum GameObject festgelegt werden sollen (etwa eine Texture, die bei jedem GameObject zufällig neu gewählt werden soll).
 
-Nun können mithilfe der Component Änderungen am GameObject vorgenommen werden. Die Attribut `gameObject` verweist dabei auf das GameObject, dem diese Component zugeordnet ist.
+Nun können mithilfe der Component Änderungen am GameObject vorgenommen werden. Die Attribut `gameObject` verweist dabei auf das GameObject, dem diese Component zugeordnet ist. Um regelmäßige Änderungen / Überprüfungen vorzunehmen muss die Methode `tick(float delta)` überschrieben werden, die jeden Tick aufgerufen wird. Außerdem kann die Methode `render(SpriteBatch batch)` überschrieben werden, die bei jedem Render-Vorgang aufgerufen wird und zum Zeichnen zusätzlicher Details genutzt werden sollte.
 
 *more to come*
